@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10233f">
+<meta name="description" content="TCC de Ciências Econômicas: MEI, formalização, emprego e renda no setor de serviços da Bahia (2020–2025).">
+<title>TCC MEI na Bahia | Ricardo Henrique | Unijorge</title>
+<style>
+:root{font-family:Arial,Helvetica,sans-serif;color:#122743;background:#e9edf2;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}button{font:inherit}button:focus-visible,a:focus-visible{outline:3px solid #ee3040;outline-offset:3px}[hidden]{display:none!important}
+#app{min-height:100dvh;display:flex;flex-direction:column;align-items:center;background:#e9edf2}
+.toolbar{width:100%;display:flex;align-items:center;justify-content:space-between;padding:9px 20px;background:#fff;border-bottom:1px solid #dce2e8;gap:10px;min-height:58px}
+.brand{font-size:14px;font-weight:800;letter-spacing:-.02em}.brand small{display:block;font-size:11px;font-weight:500;color:#64758a;margin-top:2px}
+.tools{display:flex;align-items:center;gap:8px}.tool{padding:8px 12px;border-radius:7px;border:1px solid #dbe2e9;color:#243c59;background:white;cursor:pointer}.tool:hover,.navbutton:hover{background:#edf2f8}
+.workspace{width:100%;flex:1;display:flex;align-items:center;justify-content:center;padding:15px 20px;min-height:0}
+.deck{width:min(1350px,calc(100vw - 40px),calc((100dvh - 147px)*16/9));min-width:0;container-type:inline-size;box-shadow:0 14px 40px #172b4524;border:1px solid #dce2e7}
+.slide{aspect-ratio:16/9;width:100%;background:#f4f7fa;padding:3.15cqw 4.35cqw 2.7cqw;display:flex;flex-direction:column;position:relative;overflow:hidden;color:#142742}
+.slide.dark{background:#102540;color:#fff}.slide.cover{background:linear-gradient(122deg,#f6f8fb 0%,#f4f7fa 65%,#e7edf6 100%)}
+.slide .eyebrow{font-size:1.05cqw;letter-spacing:.16em;font-weight:800;color:#cb2636;text-transform:uppercase}
+.logo{position:absolute;right:4.4cqw;top:2.4cqw;background:white;display:flex;align-items:center;flex-direction:column;width:10cqw;padding:.4cqw .55cqw .3cqw;line-height:1}
+.logo .symbol{font-family:Georgia,serif;font-size:3.1cqw;font-weight:900;letter-spacing:-.15em}
+.logo .symbol b{color:#a21f29}.logo .symbol i{font-style:normal;color:#174d84}.logo .wordmark{font-family:Georgia,serif;font-size:1.22cqw;color:#173f70;font-weight:900;letter-spacing:-.06em}
+h1,h2,h3,p{margin:0}.slide h1{font-size:6.15cqw;line-height:1.02;letter-spacing:-.045em}.slide h2{font-size:3.15cqw;line-height:1.16;letter-spacing:-.035em;margin-top:1.7cqw}.slide p{font-size:1.43cqw;line-height:1.43}.subtitle{font-size:1.47cqw!important;color:#697e96;margin-top:1.12cqw!important}
+strong{font-weight:800}.spacer{flex:1}.slidefoot{border-top:1px solid #d9e1e9;display:flex;justify-content:space-between;gap:2cqw;align-items:center;padding-top:.72cqw;margin-top:auto;font-size:.82cqw;color:#6f8199;letter-spacing:.16em;font-weight:700;text-transform:uppercase}.dark .slidefoot{border-top-color:#294465;color:#a9bfd8}
+.label{font-size:.95cqw;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.whitecard{background:white;border-radius:1cqw;box-shadow:0 .25cqw .5cqw #15273e0a;padding:2.1cqw}.cards3,.cards4{display:grid;gap:1.5cqw;margin-top:3cqw}.cards3{grid-template-columns:repeat(3,1fr)}.cards4{grid-template-columns:repeat(4,1fr)}.card{min-height:16.3cqw}.pill{display:inline-block;background:#1d4d7c;color:#fff;padding:1.15cqw 1.45cqw;border-radius:.75cqw;font-weight:800;font-size:1.25cqw}.pill.red{background:#c92a3a}.pill.teal{background:#12958a}.pill.wine{background:#79222b}.card h3{font-size:1.7cqw;margin-top:2cqw}.card p{font-size:1.38cqw;line-height:1.35;margin-top:1.3cqw;color:#415873}
+.ribbon{background:#fae8eb;color:#ac2635;text-align:center;padding:1.15cqw 1.5cqw;border-radius:1cqw;margin-top:auto;margin-bottom:1.2cqw;font-size:1.24cqw;font-weight:800;letter-spacing:.03em}
+.metricholder{display:grid;grid-template-columns:1fr 1fr;gap:2cqw;margin-top:4.5cqw}.metric{background:#fff;border-radius:1.1cqw;padding:2.55cqw 2.8cqw;min-height:23cqw}.metric .big{font-size:7.3cqw;line-height:1;font-weight:800;letter-spacing:-.05em;color:#194b78}.metric:nth-child(2) .big{color:#ca2638}.metric h3{font-size:1.56cqw;margin-top:1.6cqw}.metric p{margin-top:1.3cqw;color:#687c94}
+.footerline{margin-top:auto;margin-bottom:1.6cqw;background:#e8f1f8;border-radius:.8cqw;padding:1.4cqw 1.5cqw;text-align:center;font-weight:800;font-size:1.38cqw;color:#214c76}
+.question{border-left:.6cqw solid #c92a3a;margin-top:5cqw;padding:1.2cqw 2cqw;font-size:3.8cqw;line-height:1.25;font-weight:800;max-width:82cqw}
+.tags{display:flex;gap:1cqw;margin-top:3.5cqw}.tag{padding:1.2cqw 1.6cqw;border-radius:.7cqw;background:#e9f0f6;color:#204a76;font-size:1.21cqw;font-weight:800;letter-spacing:.07em}
+.general{border-left:.43cqw solid #1d4d7c;padding:1.3cqw 2cqw;background:white;border-radius:.75cqw;margin-top:2.35cqw}.general p{font-size:1.6cqw;margin-top:.8cqw}.obj{min-height:16cqw}.obj h3{font-size:2.05cqw;color:#1c4d7b;margin-top:1cqw}.obj p{margin-top:1.4cqw}
+.sources{margin-top:2.4cqw;display:grid;gap:1.2cqw}.source{background:#fff;display:grid;grid-template-columns:22% 1fr 19%;align-items:center;padding:1.35cqw 1.6cqw;min-height:6cqw;border-radius:.75cqw;border-left:.47cqw solid #1e4e7c;font-size:1.26cqw}.source:nth-child(2){border-left-color:#c92a3a}.source:nth-child(3){border-left-color:#169488}.source:nth-child(4){border-left-color:#6f252e}.source b{font-size:1.27cqw}.source small{text-align:right;color:#6d8197;font-size:1.05cqw}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw;margin-top:5cqw}.step{min-height:21cqw;padding:2cqw 1.7cqw;border-radius:.85cqw;background:#23486e;color:white;position:relative}.step:not(:last-child)::after{content:"›";font-size:3cqw;font-weight:800;color:#f17e8c;position:absolute;right:-1.35cqw;top:8cqw;z-index:2}.step .num{color:#f49aa2;font-weight:900;font-size:1.8cqw}.step h3{font-size:1.6cqw;margin-top:1.6cqw}.step p{font-size:1.35cqw;margin-top:2cqw;color:#e6effa}
+.caution{background:#49324c;color:#fff;text-align:center;margin-top:auto;margin-bottom:1.2cqw;border-radius:.8cqw;padding:1.35cqw 1.5cqw;font-size:1.34cqw;font-weight:800}
+.lens{min-height:24cqw;padding:1.1cqw 1.2cqw}.lens .pill{display:block;text-align:center;font-size:1.03cqw;padding:1cqw .7cqw}.lens h3{margin-top:2.35cqw;font-size:1.55cqw}.lens p{font-size:1.27cqw;margin-top:2.5cqw}.research{margin-top:auto;margin-bottom:1cqw;background:#e9f1f8;color:#194e7b;padding:1.4cqw;text-align:center;font-weight:700;font-size:1.22cqw;border-radius:.75cqw}
+.hypotheses{margin-top:3.3cqw;display:grid;gap:1.7cqw}.hypo{background:#fff;border-radius:1cqw;padding:2cqw;display:grid;align-items:center;grid-template-columns:8cqw 26cqw 1fr;gap:2cqw;min-height:9.9cqw;box-shadow:0 .2cqw .4cqw #132d4b0a}.hypo .code{background:#1c4f7e;color:white;border-radius:.8cqw;padding:2cqw;font-size:1.7cqw;text-align:center;font-weight:800}.hypo:last-child .code{background:#ae2639}.hypo h3{font-size:1.8cqw}.hypo p{color:#38506e}
+.closingtitle{margin-top:4cqw}.closingtitle h1{font-size:4.6cqw}.closingtitle h1 span{color:#f08e9a;display:block;margin-top:1.4cqw}.closingcols{margin-top:5cqw;padding-top:3cqw;border-top:1px solid #37516c;display:grid;grid-template-columns:1fr 1fr;gap:3cqw}.closingcols h3{font-size:1.27cqw;color:#ff9baa;letter-spacing:.07em}.closingcols p{font-size:1.72cqw;line-height:1.36;margin-top:1.45cqw}.datebar{background:#2b4a70;border-radius:.9cqw;padding:1.2cqw;margin-top:auto;margin-bottom:1.4cqw;text-align:center;font-size:1.17cqw;font-weight:800}
+.refgrid{display:grid;grid-template-columns:1.12fr 1fr;gap:3cqw;margin-top:2.6cqw}.refgrid h3{font-size:1.22cqw;color:#c52b3a;letter-spacing:.09em;margin-bottom:1.25cqw}.refgrid p{font-size:1.19cqw;line-height:1.26;margin:0 0 1.1cqw;color:#314c69}.refgrid strong{color:#132a46}.refbox{background:#fff;border-radius:.8cqw;padding:1.7cqw 2cqw}
+.controls{width:min(1350px,calc(100vw - 40px));display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 5px;color:#38536d}.navbutton{cursor:pointer;padding:8px 16px;border-radius:8px;border:1px solid #cad6e3;background:white;color:#143355;font-weight:700}.navbutton:disabled{opacity:.4;cursor:not-allowed}.counter{font-size:13px;font-weight:800}.progress{width:min(180px,25vw);height:5px;border-radius:9px;background:#c7d2df;overflow:hidden;margin-top:7px}.bar{background:#cb293b;height:100%;width:9.1%;transition:width .18s}
+#notes{position:fixed;right:18px;bottom:75px;width:min(540px,calc(100vw - 36px));max-height:70dvh;overflow:auto;background:white;z-index:10;border-radius:13px;box-shadow:0 14px 55px #13243c55;border:1px solid #cad7e3;padding:24px;color:#182f4b}
+#notes h2{font-size:20px;margin-bottom:12px}.script{display:none}.noteText{white-space:pre-line;font-size:15px;line-height:1.6;color:#2a425d}.noteSmall{font-size:12px;margin-top:15px;color:#69788a}
+#help{position:fixed;inset:0;background:#0a1721ad;display:flex;align-items:center;justify-content:center;z-index:20}#help>section{width:min(420px,90vw);background:#fff;padding:25px;border-radius:13px}#help h2{font-size:21px;margin-bottom:12px}#help p{font-size:14px;line-height:1.75}#help button{margin-top:14px}
+#app:fullscreen{background:#0a1627;justify-content:center}#app:fullscreen .toolbar,#app:fullscreen .controls{display:none}#app:fullscreen .workspace{padding:0;flex:0 1 auto}#app:fullscreen .deck{width:min(100vw,177.777vh);border:0;box-shadow:none}
+@media(max-width:700px){.toolbar{padding:8px 11px}.brand{font-size:12px}.tool{padding:6px 9px}.workspace{padding:12px 7px}.deck{width:calc(100vw - 14px)}.controls{width:calc(100vw - 14px)}.navbutton{font-size:12px;padding:8px 10px}.counter{font-size:11px}#notes{bottom:60px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="app">
+<header class="toolbar"><div class="brand">TCC · Ciências Econômicas<small>MEI · Bahia · 2020–2025</small></div><div class="tools"><button type="button" class="tool" id="notesButton" aria-pressed="false" aria-controls="notes">Notas (N)</button><button type="button" class="tool" id="fullButton">Tela cheia (F)</button><button type="button" class="tool" id="helpButton" aria-controls="help">Atalhos (?)</button></div></header>
+<main class="workspace"><div class="deck" id="deck" aria-live="polite">
+
+<section class="slide cover" data-name="Capa">
+<div class="eyebrow">PROJETO DE PESQUISA · APRESENTAÇÃO ORAL</div>
+<div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<div class="spacer"></div><h1 style="max-width:72cqw;font-size:7.1cqw">MEI:<br>formalizar é<br><span style="color:#c62b39">desenvolver?</span></h1>
+<p style="max-width:74cqw;margin-top:3cqw;font-size:2cqw">A expansão do Microempreendedor Individual e sua relação com emprego, renda e formalização no setor de serviços da Bahia</p>
+<div class="spacer"></div><p style="font-size:1.45cqw;font-weight:800">Ricardo Henrique da Rocha Silva</p><p style="margin-top:.6cqw">Orientadora: Profa. Ana Mônica Hughes de Paula</p>
+<div class="slidefoot"><span>BAHIA · 2020–2025</span><span>SALVADOR · 2026</span><span>01 / 11</span></div>
+<div class="script">Apresentação do projeto: A expansão do Microempreendedor Individual e sua relação com emprego, renda e formalização no setor de serviços da Bahia, de 2020 a 2025. A pergunta que orienta o estudo é: formalizar é desenvolver? Não vou antecipar a resposta.</div></section>
+
+<section class="slide" data-name="Introdução">
+<div class="eyebrow">INTRODUÇÃO · CONTEXTUALIZAÇÃO</div><div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<h2>Mais MEIs não significam, por si só, mais empregos.</h2><p class="subtitle">Três indicadores diferentes. Uma relação que precisa ser investigada.</p>
+<div class="cards3">
+<div class="whitecard card"><span class="pill">CNPJ</span><h3>REGISTROS DE MEI</h3><p>Formalização de uma atividade empresarial.</p></div>
+<div class="whitecard card"><span class="pill red">CLT</span><h3>EMPREGO FORMAL</h3><p>Vínculos assalariados registrados.</p></div>
+<div class="whitecard card"><span class="pill teal">R$</span><h3>RENDA DO TRABALHO</h3><p>Rendimentos efetivamente recebidos.</p></div>
+</div>
+<div class="ribbon" style="width:34cqw;align-self:center">NÃO SÃO SINÔNIMOS</div><div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>02 / 11</span></div>
+<div class="script">O ponto de partida é que mais MEIs não significam, por si só, mais empregos. São três indicadores diferentes: CNPJ é o registro empresarial do MEI; emprego formal é o vínculo assalariado, acompanhado pelo Novo CAGED; renda do trabalho é o valor efetivamente recebido pelo trabalhador. Uma pessoa que já atuava por conta própria pode apenas formalizar uma atividade existente. Esses indicadores não são sinônimos.</div></section>
+
+<section class="slide" data-name="Por que a Bahia?">
+<div class="eyebrow">INTRODUÇÃO · JUSTIFICATIVA</div><div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<h2>Por que estudar a Bahia?</h2>
+<div class="metricholder"><div class="metric"><div class="big">8,0%</div><h3>Taxa de desocupação</h3><p>Bahia · 4º trimestre de 2025</p><p style="font-size:1cqw">IBGE (2026)</p></div><div class="metric"><div class="big">64,5%</div><h3>Do valor adicionado estadual</h3><p>Serviços, definição ampla · 2023</p><p style="font-size:1cqw">SEI (2025)</p></div></div>
+<div class="footerline">Mercado de trabalho desafiador + forte presença dos serviços = recorte econômico relevante.</div>
+<div class="slidefoot"><span>DADOS CONTEXTUAIS · PERÍODOS DIFERENTES</span><span>03 / 11</span></div>
+<div class="script">Escolhi a Bahia porque o mercado de trabalho apresenta desafios e o setor de serviços tem grande peso na economia. Como contexto, o IBGE informa taxa de desocupação de 8% no quarto trimestre de 2025. A SEI aponta 64,5% do valor adicionado estadual dos serviços, em definição ampla, para 2023. Os números são de períodos diferentes e têm funções distintas; não são resultados da pesquisa sobre os MEIs.</div></section>
+
+<section class="slide" data-name="Problema de pesquisa">
+<div class="eyebrow">INTRODUÇÃO · PROBLEMA DE PESQUISA</div><div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<h2>A pergunta que orienta o trabalho</h2>
+<div class="question"><span style="color:#c72b3d">QUAL É A RELAÇÃO ENTRE</span><br>a expansão do MEI e a evolução dos indicadores de formalização, emprego e renda no setor de serviços da Bahia, entre 2020 e 2025?</div>
+<div class="tags"><span class="tag">TERRITÓRIO · BAHIA</span><span class="tag">SETOR · SERVIÇOS</span><span class="tag">TEMPO · 2020 A 2025</span></div>
+<div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>04 / 11</span></div>
+<div class="script">Como está aqui no slide, a pergunta central do meu trabalho é: qual é a relação entre a expansão do MEI e a evolução dos indicadores de formalização, emprego e renda no setor de serviços da Bahia, entre 2020 e 2025? É essa pergunta que orienta o desenvolvimento da pesquisa, observando associações, não causas comprovadas.</div></section>
+
+<section class="slide" data-name="Objetivos">
+<div class="eyebrow">OBJETIVOS · GERAL E ESPECÍFICOS</div><div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<h2>Três movimentos para responder à pergunta</h2>
+<div class="general"><div class="label" style="color:#c3293c">OBJETIVO GERAL</div><p>Analisar a relação entre expansão do MEI, formalização, emprego e renda no setor de serviços da Bahia.</p></div>
+<div class="cards3" style="margin-top:2.3cqw">
+<div class="whitecard obj"><span class="pill">01</span><h3>MAPEAR</h3><p>Evolução e distribuição dos MEIs nos municípios baianos.</p></div>
+<div class="whitecard obj"><span class="pill red">02</span><h3>COMPARAR</h3><p>MEIs e indicadores de formalização, emprego e renda.</p></div>
+<div class="whitecard obj"><span class="pill teal">03</span><h3>INTERPRETAR</h3><p>Resultados e limites do MEI como política pública.</p></div></div>
+<div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>05 / 11</span></div>
+<div class="script">Para responder à pergunta, apresento um objetivo geral e três específicos. O geral é analisar a relação entre expansão do MEI, formalização, emprego e renda nos serviços da Bahia. Os específicos são mapear, comparar e interpretar. Mapear a evolução e distribuição dos MEIs nos municípios baianos (até 417 municípios, conforme dados disponíveis). Comparar as tendências do MEI com indicadores do mercado de trabalho. E interpretar os resultados e limites do MEI como política pública de formalização e inclusão produtiva.</div></section>
+
+<section class="slide" data-name="Fontes de dados">
+<div class="eyebrow">METODOLOGIA · FONTES DE DADOS</div><div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<h2>De onde virão os dados?</h2>
+<div class="sources">
+<div class="source"><b>RECEITA / SIMEI</b><span>Estoque e expansão de MEIs em serviços</span><small>Municípios baianos</small></div>
+<div class="source"><b>IBGE / PNAD</b><span>Conta própria com CNPJ, informalidade, renda real</span><small>Bahia (estadual)</small></div>
+<div class="source"><b>NOVO CAGED</b><span>Estoque e saldo de vínculos formais em serviços</span><small>Bahia (estadual)</small></div>
+<div class="source"><b>SEI / BAHIA</b><span>Contexto da estrutura econômica regional</span><small>Bahia (estadual)</small></div>
+</div>
+<div class="ribbon">SEM ENTREVISTAS · DADOS SECUNDÁRIOS · PERÍODO DE 2020 A 2025</div><div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>06 / 11</span></div>
+<div class="script">Agora, de onde virão os dados? Da Receita Federal e SIMEI, para acompanhar registros de MEIs nos municípios. Do IBGE e PNAD Contínua, para formalização, informalidade e rendimento real no nível estadual. Do Novo CAGED, para os vínculos de emprego formal. E da SEI Bahia, para compreender a estrutura econômica regional. A pesquisa não terá entrevistas: utilizará dados oficiais secundários, de 2020 a 2025. Não se deve tratar registros de MEI como empregos CLT.</div></section>
+
+<section class="slide dark" data-name="Análise dos dados">
+<div class="eyebrow" style="color:#f3a2ae">METODOLOGIA · ANÁLISE DOS DADOS</div>
+<h2>Como os dados serão analisados?</h2>
+<div class="steps">
+<div class="step"><div class="num">01</div><h3>COLETAR</h3><p>Séries oficiais<br>2020 a 2025</p></div>
+<div class="step"><div class="num">02</div><h3>PADRONIZAR</h3><p>Ano, território<br>e definição</p></div>
+<div class="step"><div class="num">03</div><h3>COMPARAR</h3><p>Crescimento e<br>índices 2020 = 100</p></div>
+<div class="step"><div class="num">04</div><h3>INTERPRETAR</h3><p>Tendências à luz<br>das teorias</p></div></div>
+<div class="caution">LIMITE: comparar tendências não prova que o MEI causou emprego ou aumento de renda.</div><div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>07 / 11</span></div>
+<div class="script">A análise seguirá quatro etapas. Primeiro, coletar as séries oficiais de 2020 a 2025. Depois, padronizar por ano, território e definição do indicador. Terceiro, comparar a evolução dos MEIs e dos indicadores econômicos usando taxas de crescimento e, quando aplicável, índice 2020 igual a 100. Por fim, interpretar as tendências à luz da teoria. Atenção: movimentações semelhantes de duas séries não demonstram que uma causou a outra.</div></section>
+
+<section class="slide" data-name="Fundamentação teórica">
+<div class="eyebrow">DISCUSSÃO · FUNDAMENTAÇÃO TEÓRICA</div><div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<h2>Quatro lentes econômicas para compreender o MEI</h2>
+<div class="cards4">
+<div class="whitecard lens"><div class="pill" style="background:#1e4f7d">LEWIS · 1954</div><h3>Estrutura produtiva</h3><p>Setores têm produtividade diferente; nem todos absorvem mão de obra da mesma forma.</p></div>
+<div class="whitecard lens"><div class="pill red" style="background:#a72235">HARRIS &amp; TODARO · 1970</div><h3>Escolhas de trabalho</h3><p>Oportunidades de emprego e renda esperada influenciam decisões.</p></div>
+<div class="whitecard lens"><div class="pill teal">SOUZA · 2012</div><h3>Desenvolvimento</h3><p>Desenvolver não é apenas aumentar registros ou produzir mais.</p></div>
+<div class="whitecard lens"><div class="pill wine">FURTADO · 2007</div><h3>Dimensão regional</h3><p>As desigualdades históricas moldam oportunidades na Bahia.</p></div></div>
+<div class="research">Complemento empírico: Corseuil, Neri e Ulyssea (Ipea, 2014) — efeitos e limites da formalização.</div>
+<div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>08 / 11</span></div>
+<div class="script">A discussão se apoia na Economia do Trabalho. Lewis ajuda a entender diferenças de produtividade e absorção da mão de obra entre setores. Harris e Todaro estudam como expectativa de renda e oportunidades influenciam decisões de trabalhadores, originalmente em um modelo de migração urbana — não específico do MEI. Souza diferencia crescimento econômico de desenvolvimento. Furtado destaca desigualdades históricas e regionais. Corseuil, Neri e Ulyssea complementam a discussão sobre os efeitos e limites da política do MEI.</div></section>
+
+<section class="slide" data-name="Hipóteses">
+<div class="eyebrow">RESULTADOS ESPERADOS · HIPÓTESES</div><div class="logo"><div class="symbol"><b>U</b><i>J</i></div><div class="wordmark">UNIJORGE</div></div>
+<h2>O que a pesquisa pretende verificar</h2>
+<div class="hypotheses">
+<div class="hypo"><div class="code">H1</div><h3>MEI e formalização</h3><p>A expansão pode acompanhar mais trabalhadores por conta própria com CNPJ.</p></div>
+<div class="hypo"><div class="code">H2</div><h3>MEI, emprego e renda</h3><p>A expansão pode se relacionar positivamente com emprego formal e renda real.</p></div>
+<div class="hypo"><div class="code">H3</div><h3>Limites da expansão</h3><p>O número de MEIs pode crescer mais que o emprego e a renda.</p></div></div>
+<div class="ribbon" style="width:42cqw;align-self:center">HIPÓTESES ≠ RESULTADOS COMPROVADOS</div><div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>09 / 11</span></div>
+<div class="script">Esses itens são hipóteses, não resultados já observados. H1: a expansão dos MEIs pode vir acompanhada de mais trabalhadores por conta própria com CNPJ. H2: pode existir relação positiva com emprego formal e renda real. H3: o número de MEIs pode crescer mais do que os indicadores de emprego e renda, inclusive porque pessoas podem recorrer ao trabalho por conta própria diante do desemprego. A pesquisa buscará verificar essas hipóteses; não vou afirmar antecipadamente qual será confirmada.</div></section>
+
+<section class="slide dark" data-name="Considerações finais">
+<div class="eyebrow" style="color:#f39ba9">CONSIDERAÇÕES FINAIS · PROJETO EM DESENVOLVIMENTO</div>
+<div class="closingtitle"><h1>Formalizar é o começo.<span>Desenvolver é a pergunta.</span></h1></div>
+<div class="closingcols">
+<div><h3>JÁ ESTRUTURADO</h3><p>Problema · objetivos · base teórica<br>metodologia e indicadores</p></div>
+<div><h3>ETAPA SEGUINTE</h3><p>Consolidar séries · comparar dados<br>redigir a análise e revisar</p></div>
+</div>
+<div class="datebar">ENTREGA FINAL PREVISTA PARA 03 DE DEZEMBRO DE 2026</div><div class="slidefoot"><span>UNIJORGE / CIÊNCIAS ECONÔMICAS</span><span>10 / 11</span></div>
+<div class="script">Para encerrar: formalizar é o começo, desenvolver é a pergunta. Abrir MEI representa formalização, mas não garante automaticamente aumento de emprego, renda ou desenvolvimento econômico. O projeto já tem problema, objetivos, teoria, metodologia e indicadores definidos. A próxima etapa é consolidar as séries, comparar dados, redigir e revisar a análise até a entrega prevista para 3 de dezembro de 2026. Muito obrigado. Este é o último slide da fala; o seguinte reúne as referências para consulta.</div></section>
+
+<section class="slide" data-name="Referências">
+<div class="eyebrow">REFERÊNCIAS · BASES CIENTÍFICAS E OFICIAIS</div><h2>Referências e bases previstas</h2>
+<div class="refgrid">
+<div class="refbox"><h3>REFERENCIAL TEÓRICO</h3>
+<p><strong>LEWIS, W. A. (1954).</strong><br>Economic development with unlimited supplies of labour. The Manchester School.</p>
+<p><strong>HARRIS, J. R.; TODARO, M. P. (1970).</strong><br>Migration, unemployment and development: a two-sector analysis. American Economic Review.</p>
+<p><strong>SOUZA, Nali de Jesus de (2012).</strong><br>Desenvolvimento econômico. 6. ed. Atlas.</p>
+<p><strong>FURTADO, Celso (2007).</strong><br>Formação econômica do Brasil. 34. ed. Companhia das Letras.</p>
+<p><strong>CORSEUIL, NERI e ULYSSEA (2014).</strong><br>Uma análise exploratória dos efeitos da política de formalização dos MEIs. Ipea.</p></div>
+<div class="refbox"><h3>FONTES E MARCO LEGAL</h3>
+<p><strong>RECEITA FEDERAL (2026).</strong><br>Estatísticas do Simples Nacional: SIMEI.</p>
+<p><strong>IBGE (2026).</strong><br>PNAD Contínua e taxa de desocupação da Bahia.</p>
+<p><strong>MINISTÉRIO DO TRABALHO E EMPREGO.</strong><br>O que é o Novo CAGED? (s. d.).</p>
+<p><strong>SEI BAHIA (2025).</strong><br>PIB consolidado de 2023 e participação dos serviços.</p>
+<p><strong>BRASIL (2006; 2008).</strong><br>Leis Complementares nº 123/2006 e nº 128/2008.</p></div>
+</div><div class="slidefoot"><span>REFERÊNCIAS COMPLETAS NO TCC IMPRESSO</span><span>11 / 11</span></div>
+<div class="script">REFERÊNCIAS — slide de consulta; não precisa ler cada referência. Todas as fontes aqui resumidas foram retiradas do trabalho e dos materiais anteriores. As referências completas estão na bibliografia do TCC impresso. Apresente apenas se solicitado pela professora.</div></section>
+
+</div></main>
+<div class="controls"><button class="navbutton" id="prev" type="button" aria-label="Voltar slide">‹ Anterior</button><div style="text-align:center"><div class="counter" id="counter">1 / 11</div><div class="progress"><div class="bar" id="bar"></div></div><div style="font-size:11px;margin-top:5px" id="slideName">Capa</div></div><button class="navbutton" id="next" type="button" aria-label="Avançar slide">Próximo ›</button></div>
+<aside id="notes" hidden aria-label="Notas do apresentador"><h2>Notas do apresentador — <span id="noteTitle"></span></h2><div class="noteText" id="noteText"></div><p class="noteSmall">Use como apoio. A apresentação não depende da leitura integral das notas.</p><button class="tool" id="closeNotes" type="button" style="margin-top:12px">Fechar</button></aside>
+<div id="help" hidden role="dialog" aria-modal="true"><section><h2>Atalhos da apresentação</h2><p>← / → para navegar<br>Espaço para avançar<br>Home / End para início e fim<br>N para abrir ou fechar notas<br>F para tela cheia<br>Esc para sair ou fechar</p><button class="tool" type="button" id="closeHelp">Entendi</button></section></div>
+</div>
+<script>
+(function(){
+'use strict';
+const app=document.getElementById('app');
+const slides=Array.from(document.querySelectorAll('.slide'));
+const counter=document.getElementById('counter'),bar=document.getElementById('bar'),slideName=document.getElementById('slideName');
+const prev=document.getElementById('prev'),next=document.getElementById('next'),notes=document.getElementById('notes');
+const notesButton=document.getElementById('notesButton'),noteText=document.getElementById('noteText'),noteTitle=document.getElementById('noteTitle');
+const help=document.getElementById('help');
+let index=0;
+function change(i){
+ index=Math.max(0,Math.min(slides.length-1,i));
+ slides.forEach((s,n)=>{s.hidden=n!==index; s.setAttribute('aria-hidden',String(n!==index));});
+ counter.textContent=(index+1)+' / '+slides.length;
+ slideName.textContent=slides[index].dataset.name||'';
+ bar.style.width=((index+1)/slides.length*100)+'%';
+ prev.disabled=index===0;next.disabled=index===slides.length-1;
+ noteTitle.textContent=slides[index].dataset.name||'';
+ noteText.textContent=slides[index].querySelector('.script').textContent.trim();
+ const hash='#slide='+(index+1);
+ if(location.hash!==hash) history.replaceState(null,'',hash);
+}
+function toggleNotes(force){
+const open=typeof force==='boolean'?force:notes.hidden;
+notes.hidden=!open;notesButton.setAttribute('aria-pressed',String(open));
+}
+function fullscreen(){
+if(document.fullscreenElement){document.exitFullscreen().catch(()=>{});}
+else if(app.requestFullscreen){app.requestFullscreen().catch(()=>{});}
+}
+prev.addEventListener('click',()=>change(index-1));next.addEventListener('click',()=>change(index+1));
+notesButton.addEventListener('click',()=>toggleNotes());document.getElementById('closeNotes').addEventListener('click',()=>toggleNotes(false));
+document.getElementById('fullButton').addEventListener('click',fullscreen);
+document.getElementById('helpButton').addEventListener('click',()=>{help.hidden=false;});
+document.getElementById('closeHelp').addEventListener('click',()=>{help.hidden=true;});
+help.addEventListener('click',e=>{if(e.target===help)help.hidden=true;});
+document.addEventListener('keydown',e=>{
+if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input,textarea,select'))return;
+if(!help.hidden){if(e.key==='Escape')help.hidden=true;return;}
+if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();change(index+1);}
+else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();change(index-1);}
+else if(e.key==='Home'){e.preventDefault();change(0);}
+else if(e.key==='End'){e.preventDefault();change(slides.length-1);}
+else if(e.key.toLowerCase()==='n'){toggleNotes();}
+else if(e.key.toLowerCase()==='f'){fullscreen();}
+else if(e.key==='Escape'){toggleNotes(false);}
+});
+let touchX=null;const deck=document.getElementById('deck');
+deck.addEventListener('touchstart',e=>{touchX=e.changedTouches[0].screenX;},{passive:true});
+deck.addEventListener('touchend',e=>{if(touchX===null)return;const delta=e.changedTouches[0].screenX-touchX;touchX=null;if(Math.abs(delta)>55)change(index+(delta<0?1:-1));},{passive:true});
+window.addEventListener('hashchange',()=>{const m=location.hash.match(/slide=(\d+)/);if(m)change(Number(m[1])-1);});
+const start=location.hash.match(/slide=(\d+)/);change(start?Number(start[1])-1:0);
+})();
+</script>
+</body>
+</html>
